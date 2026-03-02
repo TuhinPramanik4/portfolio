@@ -80,7 +80,7 @@ export const DATA = {
       badges: [],
       location: "Remote",
       title: "Software Engineer",
-      logoUrl: "/anabaslabs.png",
+      logoUrl: "https://hirishi.in/anabas-labs.png",
       start: "Jan 2026",
       end: "present",
       description:
@@ -110,46 +110,46 @@ export const DATA = {
     },
   ],
   projects: [
-    {
-      title: "Chat Collect",
-      href: "https://chatcollect.com",
-      dates: "Jan 2024 - Feb 2024",
-      active: true,
-      description:
-        "With the release of the [OpenAI GPT Store](https://openai.com/blog/introducing-the-gpt-store), I decided to build a SaaS which allows users to collect email addresses from their GPT users. This is a great way to build an audience and monetize your GPT API usage.",
-      technologies: [
-        "Next.js",
-        "Typescript",
-        "PostgreSQL",
-        "Prisma",
-        "TailwindCSS",
-        "Stripe",
-        "Shadcn UI",
-        "Magic UI",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://chatcollect.com",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "",
-      video:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/chat-collect.mp4",
-    },
+    // {
+    //   title: "Chat Collect",
+    //   href: "https://chatcollect.com",
+    //   dates: "Jan 2024 - Feb 2024",
+    //   active: true,
+    //   description:
+    //     "With the release of the [OpenAI GPT Store](https://openai.com/blog/introducing-the-gpt-store), I decided to build a SaaS which allows users to collect email addresses from their GPT users. This is a great way to build an audience and monetize your GPT API usage.",
+    //   technologies: [
+    //     "Next.js",
+    //     "Typescript",
+    //     "PostgreSQL",
+    //     "Prisma",
+    //     "TailwindCSS",
+    //     "Stripe",
+    //     "Shadcn UI",
+    //     "Magic UI",
+    //   ],
+    //   links: [
+    //     {
+    //       type: "Website",
+    //       href: "https://chatcollect.com",
+    //       icon: <Icons.globe className="size-3" />,
+    //     },
+    //   ],
+    //   image: "",
+    //   video:
+    //     "https://pub-83c5db439b40468498f97946200806f7.r2.dev/chat-collect.mp4",
+    // },
    
   
   ],
   hackathons: [
     {
-      title: "Hack Western 5",
-      dates: "November 23rd - 25th, 2018",
-      location: "London, Ontario",
+      title: "Hack4Bengal",
+      dates: "Jun 20 - 22, 2025",
+      location: "New Town, Kolkata",
       description:
-        "Developed a mobile application which delivered bedtime stories to children using augmented reality.",
+        "Developed a Ai powered web application that helps users to prepare for job interviews by providing them with a platform to practice coding problems, mock interviews, and receive feedback on their performance.",
       image:
-        "https://pub-83c5db439b40468498f97946200806f7.r2.dev/hackline/hack-western.png",
+        "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y+mAAAAzFBMVEVHcEzw+/vnycf6m5n7sK77+vj6/Pvx+ff7Fxn9FBT+ISH+kI/////+//75+vn4+vj5/fz0HBz+Fxf/Fhb/FBT9d3f+/v7+///6ExP+FRX/Fxf9bW39///9/v7+//77/Pv7Gx3+ERH9Fxr+Q0P1+fj49PT5/Pv+EBD8Ghr+Fxf+Fhb9//78Zmb8QUH9Kiv+CAj/Fxf98fD8Xl72/Pz9Y2L/CQn+xMT8+vn+pqX/HR39///+q6v+qqr9UVH+3Nz9eXn+Tk79j4/6v776/fzydAIuAAAARHRSTlMABgNaYXptDxJXxv//8IhVNwez9v/7+9g6oP/up8zjmjKpI78YKUpxQYXRu+Nu/4bY6LIih//7Yfv/z////v3A/+2m1ikpCpgAAAEdSURBVHgBlclTAsNAEADQCTfbxs7Utm3d/061/X4f/IEBlnmbHC+I5HVJNBSWFVXTn8ugpmU7iuwqnvB4fmAh2pFoLO7KiftKhlLpABEzTFZTFHIzRtJENFmgFgYAkMvfXgFxlwYULcxk4UG6VD6l7VQ08tjJS3qJHDw6pI92NZ+tFaRXadC6CdCwmukXCaTlA5QQiy+Stl0l0Wk8JS2nDNLt1fvu4DlB4gbR4cgOj3NPmdUHFVee7DLW2WWQvM1oXJFlebpLV9wlNkvSNbW4fEq50rZ3SQ24IsIxZ/Pxomft6k6ncsher9ouAAsP9Pgue7gM8/CEzVXkaW+2mrsC+2Lz0f5wvYlvxF0+ywqqnlBVjYFXCMNmCSEs/GILwF8h4vJQi7gAAAAASUVORK5CYII=",
       mlh: "https://s3.amazonaws.com/logged-assets/trust-badge/2019/mlh-trust-badge-2019-white.svg",
       links: [] as { href: string; title: string; icon: React.ReactNode }[],
     },
