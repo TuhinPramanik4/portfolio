@@ -74,18 +74,6 @@ export const DATA = {
   },
 
   work: [
-    {
-      company: "Anabas Labs",
-      href: "https://anabaslabs.com",
-      badges: [],
-      location: "Remote",
-      title: "Software Engineer",
-      logoUrl: "https://hirishi.in/anabas-labs.png",
-      start: "Jan 2026",
-      end: "present",
-      description:
-        "AnabasLabs is a software engineering studio building scalable web, mobile, and AI-powered systems for real-world use. We work with startups and businesses to turn complex problems into reliable, production-ready software that performs, grows, and actually gets used.",
-    },
      {
       company: "Amigo Sollutions",
       href: "",
