@@ -3,13 +3,16 @@ import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { DATA } from "@/data/resume";
+import { SKILL_ICON_PATHS } from "@/data/skill-icons";
 import Link from "next/link";
 import Markdown from "react-markdown";
 import ContactSection from "@/components/section/contact-section";
 import HackathonsSection from "@/components/section/hackathons-section";
 // import ProjectsSection from "@/components/section/projects-section";
 import WorkSection from "@/components/section/work-section";
-import { ArrowUpRight } from "lucide-react";
+import GithubContributions from "@/components/github-contributions";
+import { Button } from "@/components/ui/button";
+import { ArrowUpRight, Download, FileText } from "lucide-react";
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -31,6 +34,26 @@ export default function Page() {
                 delay={BLUR_FADE_DELAY}
                 text={DATA.description}
               />
+              <BlurFade delay={BLUR_FADE_DELAY * 2}>
+                <div className="flex flex-wrap items-center gap-2 pt-1">
+                  <Button asChild size="sm">
+                    <a
+                      href={DATA.resumeUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <FileText className="size-4" />
+                      Preview CV
+                    </a>
+                  </Button>
+                  <Button asChild size="sm" variant="outline">
+                    <a href={DATA.resumeUrl} download>
+                      <Download className="size-4" />
+                      Download CV
+                    </a>
+                  </Button>
+                </div>
+              </BlurFade>
             </div>
             <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2">
               <Avatar className="size-24 md:size-32 border rounded-full shadow-lg ring-4 ring-muted">
@@ -114,7 +137,7 @@ export default function Page() {
         </div>
       </section>
       <section id="skills">
-        <div className="flex min-h-0 flex-col gap-y-4">
+        <div className="flex min-h-0 flex-col gap-y-5">
           <BlurFade delay={BLUR_FADE_DELAY * 9}>
             <h2 className="text-xl font-bold">Skills</h2>
           </BlurFade>
@@ -128,6 +151,52 @@ export default function Page() {
               </BlurFade>
             ))}
           </div>
+          <div className="flex flex-col gap-y-5">
+            {DATA.skillGroups.map((group, gid) => (
+              <BlurFade
+                key={group.category}
+                delay={BLUR_FADE_DELAY * 11 + gid * 0.05}
+              >
+                <div className="flex flex-col gap-y-2">
+                  <h3 className="text-sm font-semibold text-muted-foreground">
+                    {group.category}
+                  </h3>
+                  <div className="flex flex-wrap gap-2">
+                    {group.skills.map((skill) => (
+                      <div
+                        key={skill.name}
+                        className="border bg-background border-border ring-2 ring-border/20 rounded-xl h-8 w-fit px-4 flex items-center gap-2"
+                      >
+                        {"slug" in skill && skill.slug && (
+                          <svg
+                            viewBox="0 0 24 24"
+                            fill="currentColor"
+                            aria-hidden
+                            className="size-4 text-foreground/80 shrink-0"
+                          >
+                            <path d={SKILL_ICON_PATHS[skill.slug]} />
+                          </svg>
+                        )}
+                        <span className="text-foreground text-sm font-medium">
+                          {skill.name}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </BlurFade>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section id="github">
+        <div className="flex min-h-0 flex-col gap-y-4">
+          <BlurFade delay={BLUR_FADE_DELAY * 12}>
+            <h2 className="text-xl font-bold">GitHub Contributions</h2>
+          </BlurFade>
+          <BlurFade delay={BLUR_FADE_DELAY * 12.5}>
+            <GithubContributions />
+          </BlurFade>
         </div>
       </section>
       {/* <section id="projects">

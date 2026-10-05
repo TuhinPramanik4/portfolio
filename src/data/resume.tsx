@@ -5,12 +5,8 @@ import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
 import { Typescript } from "@/components/ui/svgs/typescript";
 import { Nodejs } from "@/components/ui/svgs/nodejs";
 import { Python } from "@/components/ui/svgs/python";
-import { Golang } from "@/components/ui/svgs/golang";
 import { Postgresql } from "@/components/ui/svgs/postgresql";
 import { Docker } from "@/components/ui/svgs/docker";
-import { Kubernetes } from "@/components/ui/svgs/kubernetes";
-import { Java } from "@/components/ui/svgs/java";
-import { Csharp } from "@/components/ui/svgs/csharp";
 
 export const DATA = {
   name: "Tuhin Pramanik",
@@ -18,23 +14,119 @@ export const DATA = {
   url: "https://tuhinpramanik.io",
   location: "Kolkata , India",
   locationLink: "https://www.google.com/maps/place/kolkata",
+  githubUsername: "TuhinPramanik4",
+  resumeUrl: "/Tuhin_Pramanik_Resume.pdf",
   description:
     "Software Engineer turned Entrepreneur. I love building things and helping people.",
   summary:
     "I am a software developer focused on building full-stack web apps, AI tools, and automation systems. I work with modern JavaScript, databases, and scalable backend services to create practical, user-centric products. I enjoy turning ideas into reliable solutions that solve real business problems and improve everyday workflows while continuously learning system design and performance.",
   avatarUrl: "/myself.jpeg",
+  // Featured stack shown as icon chips
   skills: [
     { name: "React", icon: ReactLight },
     { name: "Next.js", icon: NextjsIconDark },
     { name: "Typescript", icon: Typescript },
     { name: "Node.js", icon: Nodejs },
     { name: "Python", icon: Python },
-    { name: "Go", icon: Golang },
     { name: "Postgres", icon: Postgresql },
     { name: "Docker", icon: Docker },
-    { name: "Kubernetes", icon: Kubernetes },
-    { name: "Java", icon: Java },
-    { name: "C++", icon: Csharp },
+  ],
+  // Full, categorized skill set. `slug` maps to a brand glyph in skill-icons.ts.
+  skillGroups: [
+    {
+      category: "Languages",
+      skills: [
+        { name: "JavaScript (ES6+)", slug: "javascript" },
+        { name: "TypeScript", slug: "typescript" },
+        { name: "Python", slug: "python" },
+        { name: "C / C++", slug: "cplusplus" },
+        { name: "SQL" },
+        { name: "Intel 8085 Assembly", slug: "intel" },
+      ],
+    },
+    {
+      category: "Web & Frameworks",
+      skills: [
+        { name: "React", slug: "react" },
+        { name: "Next.js", slug: "nextdotjs" },
+        { name: "Node.js", slug: "nodedotjs" },
+        { name: "Express.js", slug: "express" },
+        { name: "REST APIs" },
+        { name: "Tailwind CSS", slug: "tailwindcss" },
+        { name: "Framer Motion", slug: "framer" },
+        { name: "Microservices" },
+        { name: "Async Workflows" },
+      ],
+    },
+    {
+      category: "AI / ML & GenAI",
+      skills: [
+        { name: "LangChain", slug: "langchain" },
+        { name: "OpenAI SDK", slug: "openai" },
+        { name: "Gemini API", slug: "googlegemini" },
+        { name: "RAG Pipelines" },
+        { name: "AI Agents" },
+        { name: "NLP" },
+        { name: "Sentiment Analysis" },
+        { name: "Word Embeddings" },
+        { name: "ML Fundamentals" },
+        { name: "n8n Automation", slug: "n8n" },
+        { name: "ElevenLabs (TTS)", slug: "elevenlabs" },
+        { name: "Speech-to-Text" },
+        { name: "Expert Systems" },
+        { name: "Fuzzy Logic" },
+      ],
+    },
+    {
+      category: "Algorithms & CS",
+      skills: [
+        { name: "Data Structures" },
+        { name: "Binary Search Trees" },
+        { name: "Union-Find" },
+        { name: "Graph Algorithms (DFS, SCC)" },
+        { name: "Kruskal's MST" },
+        { name: "Dijkstra" },
+        { name: "FFT" },
+        { name: "Genetic Algorithms" },
+        { name: "Minimax" },
+        { name: "Pollard's Rho" },
+      ],
+    },
+    {
+      category: "Databases & Infrastructure",
+      skills: [
+        { name: "PostgreSQL", slug: "postgresql" },
+        { name: "MongoDB", slug: "mongodb" },
+        { name: "MongoDB Atlas", slug: "mongodb" },
+        { name: "Docker", slug: "docker" },
+        { name: "CI/CD" },
+        { name: "Azure DevOps", slug: "azuredevops" },
+        { name: "Cloud (Azure, Render, Koyeb)" },
+        { name: "Linux / Ubuntu & Bash", slug: "ubuntu" },
+      ],
+    },
+    {
+      category: "Specialized & Experimental",
+      skills: [
+        { name: "Quantum Computing (Qiskit)", slug: "qiskit" },
+        { name: "OpenCV / Image Processing", slug: "opencv" },
+        { name: "Blockchain / Web3", slug: "ethereum" },
+        { name: "Cybersecurity" },
+        { name: "Embedded Systems (ESP32)", slug: "espressif" },
+        { name: "Sensor Fusion (IMU)" },
+        { name: "GNSS / NavIC" },
+        { name: "Edge ML" },
+      ],
+    },
+    {
+      category: "Tools & Platforms",
+      skills: [
+        { name: "Git & GitHub", slug: "github" },
+        { name: "VS Code" },
+        { name: "Postman", slug: "postman" },
+        { name: "n8n", slug: "n8n" },
+      ],
+    },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
