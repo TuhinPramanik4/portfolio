@@ -70,14 +70,20 @@ export default function WorkSection() {
                 </div>
               </div>
               <div className="flex items-center gap-1 text-xs tabular-nums text-muted-foreground text-right flex-none">
-                <span>
-                  {work.start} - {work.end ?? "Present"}
-                </span>
+                {work.start && (
+                  <span>
+                    {work.start} - {work.end || "Present"}
+                  </span>
+                )}
               </div>
             </div>
           </AccordionTrigger>
           <AccordionContent className="p-0 ml-13 text-xs sm:text-sm text-muted-foreground">
-            {work.description}
+            <ul className="list-disc pl-4 space-y-1">
+              {work.description.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
           </AccordionContent>
         </AccordionItem>
       ))}
